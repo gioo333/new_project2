@@ -1,0 +1,207 @@
+.back {
+        margin: 400px;
+        background-image: url(images/1.png);
+}
+
+.back1 {
+        margin-left: 50px;
+
+}
+
+.back3 {
+        margin-bottom: 20px;
+}
+
+.back4 {
+        margin: 15px;
+        font-style: italic;
+}
+
+.back5 {
+        margin: 15px;
+}
+
+.back5_1 {
+        text-decoration: underline;
+}
+
+.front {
+        margin-left: 50px;
+        margin-right: 50px;
+}
+
+.font1 {
+        text-align: center;
+        font-size: 11px;
+}
+
+.pict {
+
+        text-align: end;
+        columns: auto;
+}
+
+.img {
+        margin: 30px;
+        height: 500px;
+
+}
+
+.grid-container {
+        display: grid;
+
+  
+  grid-template-columns: 1fr 1fr; 
+
+  
+  gap: 20px;
+}
+
+.column-item {
+  
+        margin: auto;
+        display: inline;
+         margin-left: 10px;
+        text-overflow: hidden;  
+        margin-top: 150px;
+        margin-bottom: 150px;
+        text-overflow: ellipsis;
+        text-indent: 10px;
+        margin-right: 25px;
+       
+        
+    
+}
+
+.column-item1 {
+        border: 2px solid hidden;
+        
+
+}
+
+.cc {
+        margin-left: 50px;
+}
+
+.imgg {
+        height: 400px;
+        width: 600px;
+}
+
+.poto {
+        width: 300px;
+        margin-top: 70px;
+}
+
+.gg {
+        float: left;
+
+}
+
+.new {
+        
+        text-align: center;
+
+}
+
+.new1 {
+        margin-left: 30px;
+        margin-top: 30px;
+}
+
+
+.grid-container1 {
+        display: grid;
+
+  
+  grid-template-columns: 1fr 1fr; 
+
+  
+  gap: 20px;
+}
+
+.column-item1 {
+  
+        margin: auto;
+        display: inline;
+         margin-left: 50px;
+        text-overflow: hidden;  
+        margin-top: 10px;
+        margin-bottom: 150px;
+        text-overflow: ellipsis;
+        text-indent: 10px;
+        margin-right: 25px;
+       
+        
+    
+}
+
+.column-item2 {
+        border: 2px solid hidden;
+        
+
+}
+
+.column-item11 {
+       height: 300px; 
+}
+
+
+.nr {
+        margin-left: 60px;
+        margin-right: 60px;
+        color: blue;
+        height: 5px;
+        background-color: blue;
+
+}
+
+.neww1 {
+        text-align: center;
+        margin-bottom: 20px;
+}
+
+.neww2 {
+        margin-left: 50px;
+        margin-right: 50px;
+}
+
+.neww3 {
+        
+        text-overflow: ellipsis;
+         color: #333;
+        font-size: 16px;
+        margin-top: 0;
+        margin-bottom: 15px;
+        font-weight: bold;
+        margin-left: 20px;
+        
+}
+
+.column-item112 {
+  
+        margin: auto;
+        display: inline;
+        text-overflow: hidden;  
+        margin-top: 10px;
+        margin-bottom: 150px;
+        text-overflow: ellipsis;
+        text-indent: 10px;
+        
+        flex: 2; 
+        padding-right: 30px; 
+        font-size: 1.1em;
+        
+       
+        
+    
+}
+
+.column-item12 {
+       height: 400px; 
+       width: 400px;
+}
+
+.arr {
+        text-decoration-thickness: bold;
+}
